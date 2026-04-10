@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+    @apply bg-black text-white;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+* {
+    transition: all 0.3s ease;
+}
