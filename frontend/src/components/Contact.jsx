@@ -19,7 +19,7 @@ function Contact() {
     setLoading(true);
 
     try {
-      await fetch("http://localhost:5000/contact", {
+      await fetch("https://mern-backend-8it0.onrender.com", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
