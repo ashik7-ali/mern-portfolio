@@ -12,7 +12,7 @@ import {
 import skillsImg from "../assets/skills.png";
 
 const skills = [
-  { name: "React", level: 90, desc: "Building modern UI", icon: FaReact },
+  { name: "React", level: 85, desc: "Building modern UI", icon: FaReact },
   { name: "Node.js", level: 85, desc: "Backend & APIs", icon: FaNodeJs },
   { name: "MongoDB", level: 80, desc: "Database handling", icon: FaDatabase },
   { name: "HTML", level: 95, desc: "Semantic structure", icon: FaHtml5 },
