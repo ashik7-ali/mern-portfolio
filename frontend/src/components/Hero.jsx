@@ -60,9 +60,11 @@ const Hero = () => {
 
           {/* BUTTONS */}
           <div className="mt-8 flex gap-6">
+            <a href="#contact">
             <button className="bg-white/10 px-5 py-2 rounded-md text-sm hover:bg-white/20 transition">
               Contact me
             </button>
+            </a>
 
           </div>
 
