@@ -5,7 +5,7 @@ import { TypeAnimation } from "react-type-animation";
 
 const Hero = () => {
   return (
-    <section id="home" className="min-h-screen flex items-start pt-40">
+    <section id="home" className="min-h-screen flex items-start pt-20">
       <motion.section
        id="home"
        initial={{ opacity: 0, y: 50 }}
@@ -14,7 +14,7 @@ const Hero = () => {
        transition={{ duration: 0.8 }}
 >
 
-      <div className="max-w-7xl mx-auto px6 md:px-16 lg:px-24 w-full 
+      <div className="max-w-7xl mx-auto px-6 md:px-16 lg:px-36 w-full 
                 flex flex-col md:flex-row 
                 items-start justify-between 
                 gap-16 md:gap-28">
@@ -97,7 +97,7 @@ const Hero = () => {
           <img
           src={profile}
           alt="profile"
-             className="w-[400px] sm:w-[300px] md:w-[500px] 
+             className="w-full max-w-[500px] h-[500px]
              object-cover object-top 
              grayscale contrast-125 brightness-100"
 />

@@ -42,7 +42,7 @@ function About() {
             <img
               src={pro}
               alt="about"
-              className="w-[260px] md:w-[320px] h-[320px] md:h-[400px] object-cover rounded-lg grayscale"
+              className="w-[260px] md:w-[320px] h-[300px] md:h-[350px] object-cover rounded-lg grayscale"
             />
           </div>
 
