@@ -3,7 +3,7 @@ import { FaDownload } from "react-icons/fa";
 function ResumeButton() {
   return (
     <a
-      href="/resume.pdf"
+      href="/Resume.pdf"
       download
       className="fixed bottom-6 right-6 
            bg-gray-200/70 text-black 
